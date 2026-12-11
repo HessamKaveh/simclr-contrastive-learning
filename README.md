@@ -1,6 +1,6 @@
 # sensoraug: can a robot undo its camera's blur and darkness without labels?
 
-[![CI](https://github.com/HessamKaveh/simclr-contrastive-learning/actions/workflows/ci.yml/badge.svg)](https://github.com/HessamKaveh/simclr-contrastive-learning/actions/workflows/ci.yml) ![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue.svg) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24465874.svg)](https://doi.org/10.5281/zenodo.24465874)
+[![CI](https://github.com/HessamKaveh/sensoraug/actions/workflows/ci.yml/badge.svg)](https://github.com/HessamKaveh/sensoraug/actions/workflows/ci.yml) ![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue.svg) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24465874.svg)](https://doi.org/10.5281/zenodo.24465874)
 
 A robot camera blurs when the arm moves, goes dark in a corner of the lab and compresses its stream to save
 bandwidth. Vision models are usually trained and benchmarked on clean photos. `sensoraug` is a small package to
@@ -15,7 +15,7 @@ training.*
 ## Quickstart
 
 ```bash
-pip install "sensoraug[torch] @ git+https://github.com/HessamKaveh/simclr-contrastive-learning"
+pip install "sensoraug[torch] @ git+https://github.com/HessamKaveh/sensoraug"
 sensoraug show photo.jpg -o grid.jpg           # every corruption at severity 1-3 on your own image
 ```
 
@@ -47,7 +47,7 @@ my_head(adapter(enc(new_frames)))                # the head you already have, no
 
 The adapter is a residual MLP trained to map the embedding of a degraded image back to the embedding of the clean
 one, and to leave clean embeddings alone. Because its output lives in the encoder's own embedding space, linear
-heads, nearest-neighbour memories (such as [`teachable`](https://github.com/HessamKaveh/few-shot-open-set)) and
+heads, nearest-neighbour memories (such as [`teachable`](https://github.com/HessamKaveh/teachable)) and
 anything else built on clean embeddings keep working.
 
 | corruption | camera (used for training) | held out (never used) |
@@ -285,7 +285,7 @@ src/train.py, evaluate.py  part 1 (src/corrupt.py now re-exports sensoraug.corru
 ```
 
 Part 1's SimCLR encoders are attached to the
-[v2.0.0 release](https://github.com/HessamKaveh/simclr-contrastive-learning/releases/tag/v2.0.0)
+[v2.0.0 release](https://github.com/HessamKaveh/sensoraug/releases/tag/v2.0.0)
 (`load_encoder("simclr_sensor")` downloads them). The first version of this repository (plain SimCLR and a linear
 probe) is in the git history, with its weights in the `v1.0` release.
 
@@ -313,7 +313,7 @@ If you use this code, please cite it (metadata in [`CITATION.cff`](CITATION.cff)
   year    = {2026},
   version = {2.0.0},
   doi     = {10.5281/zenodo.24465874},
-  url     = {https://github.com/HessamKaveh/simclr-contrastive-learning},
+  url     = {https://github.com/HessamKaveh/sensoraug},
   license = {MIT}
 }
 ```

@@ -19,7 +19,7 @@ torch = ["torch>=2.2", "torchvision", "transformers"]
 sensoraug = "sensoraug.cli:main"
 
 [project.urls]
-Repository = "https://github.com/HessamKaveh/simclr-contrastive-learning"
+Repository = "https://github.com/HessamKaveh/sensoraug"
 
 [tool.setuptools]
 packages = ["sensoraug"]

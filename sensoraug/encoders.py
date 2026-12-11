@@ -13,7 +13,7 @@ import os
 import numpy as np
 
 ENCODERS = ["dinov2_vits14", "dinov2_vitb14", "clip_vitb16", "simclr_sensor", "simclr_std"]
-RELEASE = "https://github.com/HessamKaveh/simclr-contrastive-learning/releases/download/v2.0.0/{}.pt"
+RELEASE = "https://github.com/HessamKaveh/sensoraug/releases/download/v2.0.0/{}.pt"
 CIFAR_MEAN, CIFAR_STD = (0.4914, 0.4822, 0.4465), (0.2470, 0.2435, 0.2616)
 
 

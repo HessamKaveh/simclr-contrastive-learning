@@ -6,7 +6,7 @@ authors:
   - family-names: Kaveh
     given-names: Hessam
     affiliation: "Istituto Italiano di Tecnologia (IIT)"
-repository-code: "https://github.com/HessamKaveh/simclr-contrastive-learning"
+repository-code: "https://github.com/HessamKaveh/sensoraug"
 license: MIT
 doi: 10.5281/zenodo.24465874
 version: 2.0.0
