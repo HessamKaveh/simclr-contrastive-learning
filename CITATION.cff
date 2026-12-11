@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
 type: software
-title: "Does self-supervised pre-training make a robot's vision robust, or just label-efficient?"
+title: "sensoraug: camera corruptions for training and stress-testing robot vision models"
 authors:
   - family-names: Kaveh
     given-names: Hessam
@@ -9,5 +9,5 @@ authors:
 repository-code: "https://github.com/HessamKaveh/simclr-contrastive-learning"
 license: MIT
 doi: 10.5281/zenodo.24465874
-version: 1.1.0
-date-released: "2026-11-23"
+version: 2.0.0
+date-released: "2026-12-11"
